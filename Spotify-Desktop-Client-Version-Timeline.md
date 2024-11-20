@@ -1,3 +1,4 @@
+  * [v1.2.50.x](#v1250x)
   * [v1.2.37.701](#v1237701)  
   * [v1.2.33.x](#v1233x)
   * [v1.2.32.x](#v1232x)
@@ -11,6 +12,9 @@
   * [v1.1.86.857](#v1186857)
   * [v1.1.66.578](#v1166578)
   * [v1.1.59.710](#v1159710)
+
+## v1.2.50.x
+- The last version of Spotify to support "hearts" for Liked tracks and replaced with (+). The option to disable `enableAlignedCuration` has been removed in v1.2.51.x+ builds.
 
 ## v1.2.37.701
 - The last version of Spotify to work with macOS 10.15.

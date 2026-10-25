@@ -1,3 +1,4 @@
+  * [v1.2.98.301](#v1298301)  
   * [v1.2.66.447](#v1266447)  
   * [v1.2.50.x](#v1250x)
   * [v1.2.37.701](#v1237701)  
@@ -13,6 +14,9 @@
   * [v1.1.86.857](#v1186857)
   * [v1.1.66.578](#v1166578)
   * [v1.1.59.710](#v1159710)
+
+## v1.2.98.301
+- The last version of Spotify to work with macOS 12.x.
 
 ## v1.2.66.447
 - The last version of Spotify to work with macOS 11.x.
